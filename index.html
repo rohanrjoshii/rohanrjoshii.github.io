@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Rohan Joshi — Builder, Product Engineer, and AI-native developer based in Bengaluru. I turn ideas into products." />
+  <meta property="og:title" content="Rohan Joshi — Builder & Product Engineer" />
+  <meta property="og:description" content="I build things people enjoy using. Software, AI, design — whatever it takes to ship." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/styles.css" />
+  <title>Rohan Joshi — Builder & Product Engineer</title>
+</head>
+<body>
+
+  <!-- ░░ NAV ░░ -->
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#" class="nav-brand" id="nav-brand" aria-label="Home">
+        <span class="nav-wordmark">rohan<span class="nav-dot">.</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#about"   class="nl" id="nl-about">About</a>
+        <a href="#builds"  class="nl" id="nl-builds">Builds</a>
+        <a href="#stack"   class="nl" id="nl-stack">Stack</a>
+        <a href="#contact" class="nl" id="nl-contact">Contact</a>
+      </nav>
+
+      <div class="nav-right">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme" title="Toggle light/dark">
+          <!-- In dark mode: show sun (click to go light). In light mode: show moon (click to go dark). -->
+          <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+          </svg>
+        </button>
+        <a href="mailto:rohan.joshi.dev@gmail.com" class="nav-cta" id="nav-hire-cta">Get in touch</a>
+        <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ░░ HERO ░░ -->
+    <section class="hero" id="hero">
+      <canvas class="dot-grid" id="dotGrid" aria-hidden="true"></canvas>
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-wrap">
+
+        <!-- Scramble cycling traits badge -->
+        <div class="hero-tag" id="heroTag" aria-live="polite">
+          <span class="hero-tag-label" id="heroTagLabel">Builder</span>
+          <span class="hero-tag-sep">·</span>
+          <span class="hero-tag-loc">Bengaluru, India</span>
+        </div>
+
+        <h1 class="hero-heading">
+          I build things<br>people enjoy<br><em>using.</em>
+        </h1>
+
+        <p class="hero-sub">
+          Builder · Product Engineer · AI-native developer.<br>
+          Software, design, AI — whatever it takes to ship something real.
+        </p>
+
+        <div class="hero-btns">
+          <a href="#builds" class="btn-primary" id="hero-see-work">See what I've built</a>
+          <a href="mailto:rohan.joshi.dev@gmail.com" class="btn-ghost" id="hero-email">
+            rohan.joshi.dev@gmail.com
+          </a>
+        </div>
+
+        <div class="hero-metrics">
+          <div class="hm">
+            <strong data-count="15">0</strong><span>+</span>
+            <p>Screens shipped to production</p>
+          </div>
+          <div class="hm-div"></div>
+          <div class="hm">
+            <strong data-count="90">0</strong><span>%+</span>
+            <p>Deepfake detection accuracy</p>
+          </div>
+          <div class="hm-div"></div>
+          <div class="hm">
+            <strong data-count="5">0</strong>
+            <p>Languages I build in</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ░░ ABOUT ░░ -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-left">
+            <span class="section-label">About</span>
+            <h2 class="about-title">I don't stay<br>in one lane.</h2>
+          </div>
+          <div class="about-right">
+            <p class="about-p">
+              My vibe isn't "AI engineer." It isn't "competitive programmer." It isn't even "traditional software engineer."
+            </p>
+            <p class="about-p">
+              I'm a <strong>builder</strong>. I get excited by making things. I've built full-stack web apps, trained AI models for deepfake detection, shipped mobile apps, and engineered native macOS software — not because I had to, but because I wanted to.
+            </p>
+            <p class="about-p">
+              I use AI as a development partner, not a toy. I jump between Flutter, React, SwiftUI, FastAPI, and whatever else a project needs. Most people stay in one ecosystem. I don't.
+            </p>
+            <p class="about-p about-tagline">
+              "I build first, figure things out along the way, and learn whatever I need to bring an idea to life."
+            </p>
+            <div class="about-traits">
+              <span class="trait">🚀 Builder</span>
+              <span class="trait">🔥 Curious</span>
+              <span class="trait">⚡ AI-native</span>
+              <span class="trait">🎨 Product-minded</span>
+              <span class="trait">😤 Relentless</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ BUILDS ░░ -->
+    <section class="section" id="builds">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-label">Things I've Built</span>
+          <h2 class="section-title">Real products.<br>Real constraints.</h2>
+        </div>
+
+        <!-- Nimbus -->
+        <article class="build-card" id="build-nimbus">
+          <div class="bc-content">
+            <div class="bc-meta">
+              <span class="bc-tag">Native macOS</span>
+              <time class="bc-date">June 2026</time>
+            </div>
+            <h3 class="bc-title">Nimbus</h3>
+            <p class="bc-desc">A Dynamic Island clone for macOS that I built because I wanted it. Live CPU, RAM, weather, calendar events, and media controls — all in a morphing floating pill. Zero external dependencies. Kernel-level telemetry via <code>host_processor_info</code>, IOKit, and <code>getifaddrs</code>.</p>
+            <div class="bc-stats">
+              <div class="bc-stat"><strong>5</strong><span>window states</span></div>
+              <div class="bc-stat"><strong>0</strong><span>external deps</span></div>
+              <div class="bc-stat"><strong>∞</strong><span>satisfaction</span></div>
+            </div>
+            <div class="bc-stack">
+              <span>Swift</span><span>SwiftUI</span><span>AppKit</span><span>CoreLocation</span><span>EventKit</span>
+            </div>
+          </div>
+          <div class="bc-image">
+            <img src="/assets/nimbus.png" alt="Nimbus — macOS Dynamic Island clone showing system stats widget" loading="lazy" />
+          </div>
+        </article>
+
+        <!-- FilterIQ -->
+        <article class="build-card build-card-flip" id="build-filteriq">
+          <div class="bc-image">
+            <img src="/assets/filteriq.png" alt="FilterIQ — data filtering dashboard with natural language query" loading="lazy" />
+          </div>
+          <div class="bc-content">
+            <div class="bc-meta">
+              <span class="bc-tag">Data tooling</span>
+              <time class="bc-date">Feb 2026</time>
+            </div>
+            <h3 class="bc-title">FilterIQ</h3>
+            <p class="bc-desc">Natural language filtering for Excel, CSV, and PDF files. Type <code>category = Tech AND value &gt; 80</code> and it filters 10,000+ rows in under 2 seconds. Built a normalization engine with 95%+ accuracy using Pandas and regex, supporting 12+ operators.</p>
+            <div class="bc-stats">
+              <div class="bc-stat"><strong>10k+</strong><span>rows/2 sec</span></div>
+              <div class="bc-stat"><strong>80%</strong><span>time saved</span></div>
+              <div class="bc-stat"><strong>12+</strong><span>operators</span></div>
+            </div>
+            <div class="bc-stack">
+              <span>Python</span><span>FastAPI</span><span>Pandas</span><span>JavaScript</span><span>Docker</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Satya -->
+        <article class="build-card" id="build-satya">
+          <div class="bc-content">
+            <div class="bc-meta">
+              <span class="bc-tag">AI platform</span>
+              <time class="bc-date">Jan 2025</time>
+            </div>
+            <h3 class="bc-title">Satya</h3>
+            <p class="bc-desc">A deepfake detection platform that achieves 90%+ accuracy. Upload a video, it extracts 500+ frames via OpenCV, runs them through a PyTorch model, and shows real-time confidence scores. Built the full pipeline — model, API, and a React frontend for visualization.</p>
+            <div class="bc-stats">
+              <div class="bc-stat"><strong>90%+</strong><span>accuracy</span></div>
+              <div class="bc-stat"><strong>500+</strong><span>frames/video</span></div>
+            </div>
+            <div class="bc-stack">
+              <span>React</span><span>FastAPI</span><span>PyTorch</span><span>OpenCV</span>
+            </div>
+          </div>
+          <div class="bc-image">
+            <img src="/assets/satya.png" alt="Satya — deepfake detection platform showing analysis results" loading="lazy" />
+          </div>
+        </article>
+
+
+      </div>
+    </section>
+
+    <!-- ░░ STACK ░░ -->
+    <section class="section stack-section" id="stack">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-label">Stack</span>
+          <h2 class="section-title">I use whatever<br>the job needs.</h2>
+        </div>
+        <div class="stack-grid">
+          <div class="stack-group">
+            <h3>Frontend</h3>
+            <div class="tag-cloud">
+              <span>React</span><span>SwiftUI</span><span>AppKit</span>
+              <span>React Native</span><span>Flutter</span><span>Vite</span>
+            </div>
+          </div>
+          <div class="stack-group">
+            <h3>Backend</h3>
+            <div class="tag-cloud">
+              <span>FastAPI</span><span>Node.js</span><span>Firebase</span><span>REST APIs</span>
+            </div>
+          </div>
+          <div class="stack-group">
+            <h3>Data & Infra</h3>
+            <div class="tag-cloud">
+              <span>PostgreSQL</span><span>Supabase</span><span>Firestore</span>
+              <span>MySQL</span><span>Docker</span><span>GitHub Actions</span>
+            </div>
+          </div>
+          <div class="stack-group">
+            <h3>AI / ML</h3>
+            <div class="tag-cloud">
+              <span>PyTorch</span><span>TensorFlow</span><span>OpenCV</span>
+              <span>Hugging Face</span><span>Pandas</span>
+            </div>
+          </div>
+          <div class="stack-group">
+            <h3>Languages</h3>
+            <div class="tag-cloud">
+              <span>Python</span><span>JavaScript</span><span>TypeScript</span>
+              <span>Swift</span><span>Dart</span><span>Java</span>
+            </div>
+          </div>
+          <div class="stack-group">
+            <h3>AI Tools I use daily</h3>
+            <div class="tag-cloud">
+              <span>Claude</span><span>Gemini</span><span>ChatGPT</span><span>Cursor</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ CREDENTIALS ░░ -->
+    <section class="section creds-section" id="creds">
+      <div class="container">
+        <div class="creds-grid">
+          <div class="cred-edu">
+            <span class="section-label">Education</span>
+            <h3 class="cred-uni">PES University</h3>
+            <p class="cred-degree">Bachelor of Computer Applications (BCA)</p>
+            <p class="cred-detail">Aug 2023 – May 2026 · RR Campus, Bengaluru</p>
+          </div>
+          <div class="cred-certs">
+            <span class="section-label">Certifications</span>
+            <ul class="cert-list">
+              <li>
+                <div class="cert-num">01</div>
+                <div class="cert-info">
+                  <strong>Oracle OCI Generative AI Professional</strong>
+                  <span>Oracle</span>
+                </div>
+              </li>
+              <li>
+                <div class="cert-num">02</div>
+                <div class="cert-info">
+                  <strong>Google AI Intensive (5-Day)</strong>
+                  <span>Google</span>
+                </div>
+              </li>
+              <li>
+                <div class="cert-num">03</div>
+                <div class="cert-info">
+                  <strong>McKinsey Forward Program</strong>
+                  <span>McKinsey &amp; Company</span>
+                </div>
+              </li>
+              <li>
+                <div class="cert-num">04</div>
+                <div class="cert-info">
+                  <strong>AI Fluency for Students</strong>
+                  <span>Anthropic</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ CONTACT ░░ -->
+    <footer class="contact-section" id="contact">
+      <div class="container">
+        <div class="contact-wrap">
+          <div class="contact-left">
+            <span class="section-label">Get in touch</span>
+            <h2 class="contact-title">Let's build<br>something<br>together.</h2>
+            <p class="contact-sub">Open to full-time roles and interesting freelance projects. If you have an idea that needs building, I'd love to talk.</p>
+          </div>
+          <div class="contact-right">
+            <a href="mailto:rohan.joshi.dev@gmail.com" class="contact-row" id="contact-email">
+              <div class="cr-label">Email</div>
+              <div class="cr-value">rohan.joshi.dev@gmail.com</div>
+              <div class="cr-arrow">↗</div>
+            </a>
+            <a href="tel:+916361195409" class="contact-row" id="contact-phone">
+              <div class="cr-label">Phone</div>
+              <div class="cr-value">+91 6361 195 409</div>
+              <div class="cr-arrow">↗</div>
+            </a>
+            <a href="https://linkedin.com/in/rohanrj1008" target="_blank" rel="noreferrer" class="contact-row" id="contact-linkedin">
+              <div class="cr-label">LinkedIn</div>
+              <div class="cr-value">linkedin.com/in/rohanrj1008</div>
+              <div class="cr-arrow">↗</div>
+            </a>
+            <a href="https://github.com/rohanrjoshii" target="_blank" rel="noreferrer" class="contact-row" id="contact-github">
+              <div class="cr-label">GitHub</div>
+              <div class="cr-value">github.com/rohanrjoshii</div>
+              <div class="cr-arrow">↗</div>
+            </a>
+          </div>
+        </div>
+        <div class="footer-bar">
+          <p>© 2026 Rohan Joshi. Built with intention, not a template.</p>
+          <p>Bengaluru, Karnataka 🇮🇳</p>
+        </div>
+      </div>
+    </footer>
+
+  </main>
+
+  <script src="/src/main.js"></script>
+</body>
+</html>
